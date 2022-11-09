@@ -7,3 +7,6 @@ the Desktop (pressing 7 in the main menu) is HORRIBLY INCOMPLETE, and has litera
 - pressing space showcases a test window creating function, has a test button in it as well.
 - pressing f1 showcases the beta of what the character editor would look like, unfinished.
 - pressing f2 opens your most recent account of playstate (aka the last song you've played)
+
+# other fun facts
+- the charting editor replicates psych engine (this is a joke don't hurt me)
