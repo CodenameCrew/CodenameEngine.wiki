@@ -18,9 +18,9 @@
 | `y` | 0 | Global Y Positional offset |
 | `camx` | Character's Midpoint | Global X Camera offset |
 | `camy` | Character's Midpoint | Global Y Camera offset |
-| `holdTime` | 4 |
-| `flipX` | false |
-| `icon` | `<file.xml>`'s name |
-| `scale` | 1 |
-| `antialiasing` | true |
-| `sprite` | `<file.xml>`'s name |
+| `holdTime` | 4 | Sing Anim's Length |
+| `flipX` | false | Flip's Character's Sprite |
+| `icon` | `<file.xml>`'s name | Name of Character's icon |
+| `scale` | 1 | Character's Scale | 
+| `antialiasing` | true | Softens edges to sprite |
+| `sprite` | `<file.xml>`'s name | Name of Character's spritesheet |
