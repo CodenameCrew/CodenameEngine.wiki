@@ -1,1 +1,1 @@
-NOTE: If you have a fork of the source code, there's automatically generating documentation formatted like `https://api.haxe.org`, head to `pages/index.html`.
+NOTE: If you downloaded the source code, there's automatically generating documentation formatted like [Haxe's API](https://api.haxe.org), open `pages/index.html`.
