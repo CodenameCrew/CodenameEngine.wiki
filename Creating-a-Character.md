@@ -1,6 +1,7 @@
 
 # The Character
-- [Character](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/game/Character.hx) files are found in `data/characters/<file>.xml`
+- [Character](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/game/Character.hx) files are found in `data/characters/<file>.xml`.
+- Spritesheets are located in `images/characters`, and Icons are located in `images/icons`.
 - All variables are optional; If a piece of information is not given, the engine will auto-assign that variable to it's Default Value.
 
 ```lua
