@@ -1,6 +1,6 @@
 # The Character
 - Character files are found in `data/characters/<file>.xml`
-- All variables are optional; If a piece of information is not given, the engine will auto-assign the Default Value.
+- All variables are optional; If a piece of information is not given, the engine will auto-assign that variable to it's Default Value.
 ```lua
 <!DOCTYPE codename-engine-character>
 <character isPlayer="false" isGF="false" x="0" y="0" camx="0" camy="0" holdTime="4" flipX="false" icon="charNAME" scale="1" antialiasing="true" sprite="charNAME">
