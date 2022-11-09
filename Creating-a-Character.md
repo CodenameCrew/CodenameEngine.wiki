@@ -1,5 +1,9 @@
 wip one sec
 
+making a template file so that you can see all of the shit, note some of them are optional
+
+ill explain this stuff later
+
 
 ```lua
 -- EXAMPLE CHARACTER XML DATA FILE
