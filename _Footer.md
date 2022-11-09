@@ -1,1 +1,1 @@
-NOTE: If you have a fork of the source code, you can read automatically generating documentation formatted similar to haxeflixel's documentation, head to `pages/index.html`
+NOTE: If you have a fork of the source code, there's automatically generating documentation formatted like `https://api.haxe.org`, head to `pages/index.html`
