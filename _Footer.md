@@ -1,0 +1,1 @@
+NOTE: If you have a fork of the source code, you can read automatically generating documentation formatted similar to haxeflixel's documentation, head to `pages/doc.index`
