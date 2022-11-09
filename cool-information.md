@@ -9,4 +9,4 @@ the Desktop (pressing 7 in the main menu) is HORRIBLY INCOMPLETE, and has litera
 - pressing f2 opens your most recent account of playstate (aka the last song you've played)
 
 # other fun facts
-- the charting editor replicates psych engine (this is a joke don't hurt me)
+- the charting editor replicates psych engine sometimes (this is a joke don't hurt me)
