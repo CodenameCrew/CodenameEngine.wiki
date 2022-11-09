@@ -1,0 +1,1 @@
+just making this page in case i think of some small detail or something to think about yk
