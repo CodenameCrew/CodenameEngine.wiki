@@ -19,7 +19,7 @@
 | `icon` | Name of the Icon next to the Song. |
 | `color` | Hex color of background. |
 
-# FreeplaySonglist Example
+# Freeplay Songlist Example
 ```json
 {
     "addOGSongs": false,
