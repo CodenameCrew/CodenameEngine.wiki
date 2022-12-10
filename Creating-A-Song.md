@@ -1,9 +1,12 @@
 # The Files
 - Chart files are placed in the `/data/charts` folder.
+- JSONs are named only by their difficulties and not including the song name. (`easy.json, normal.json, hard.json`)
+- Custom difficulties are permitted and automatically added in alphabetical order after the main 3 difficulties.
+- Additional HScript files can be placed next to the charts (`.hx, .hxs, .hscript`).
 - Audio files are placed in the `/songs` folder.
 - `freeplaySongist.json` is placed in the `/data` folder, used for putting all songs into the Freeplay Menu.
 
-# FreeplaySonglist Options
+# Freeplay Songlist Options
 
 | Variable | Information |
 | --- | --- |
