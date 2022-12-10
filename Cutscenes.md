@@ -10,3 +10,4 @@ function create() {
 }
 ```
 ###### Example of playing a video during a cutscene.
+Running the `close();` function either starts from intro or ends from cutscene.
