@@ -24,4 +24,4 @@ the Desktop (pressing 7 in the main menu) is HORRIBLY INCOMPLETE, and has litera
 - tankman doesn't play any special animations during ugh
 - i don't remember if the guns cutscene was uncoded at one point but im also noting down it's just a video
 - same thing but with stress cutscene
-- the "heh, pretty good" animation is slightly broken
+- in stress the "heh, pretty good" animation is slightly broken
