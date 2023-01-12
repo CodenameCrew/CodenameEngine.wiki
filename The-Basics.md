@@ -1,0 +1,1 @@
+gonna move the basic ass shit here later, i just wanted to name it "the basics" cuz it reminded me of tom scott and also baldi lmao
