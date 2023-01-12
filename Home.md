@@ -1,6 +1,7 @@
-⚠️ NOTE: THIS ENGINE IS NOT COMPLETE, IF YOU WANNA USE IT YOU HAVE TO BUILD IT.
+⚠️ NOTE: I've noticed a SHIT ton of people in the psych server just looking at this engine for 10 seconds and going "yeah this is shit", if you are one of these people and actually want to learn, DM `WizardMantis#8325` (that's me :D), i've been following this project since its beginning and would love to fill you in.
+- oh also if you see any issues with it PLEASE create a github issue, that's what they are for 🙏 
 
-Welcome to the CodenameEngine wiki!
+## Welcome to the CodenameEngine wiki!
 
 hey guys, wizard from hit indie game friday night funkin discord server codename engine / yce server
 
