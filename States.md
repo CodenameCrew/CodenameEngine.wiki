@@ -9,17 +9,27 @@ i have an idea don't mind this tab, this won't be finished for a while
 # PlayState
 
 ## Functions
-```
-set_downscroll(v:Bool) {return camHUD.downscroll = v;}
-function get_downscroll():Bool  {return camHUD.downscroll;}
-```
+
+<details>
+<summary>PlayState Functions</summary>
+<br>
+
+onRatingUpdate(event:RatingUpdateEvent)
+- `event.cancel()` cancels the event.
+
+onCountdown(event:CountdownEvent)
+- `event.cancel()` cancels the event.
+- `event.spritepath == string` cancels the event.
+- `event.scale`
+
+</details>
 
 <details>
 <summary>PlayState Variables</summary>
 <br>
 
 | Variable | Type | Description |
-| ------------- | ------------- | ------------- |
+| ---| --- | --- |
 | instance | PlayState | Current PlayState instance. |
 | SONG | SwagSong | Song Metadata |
 | isStoryMode | bool | Whenever the song is being played in Story Mode. |
