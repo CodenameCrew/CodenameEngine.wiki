@@ -11,7 +11,7 @@ i have an idea don't mind this tab, this won't be finished for a while
 ## Functions
 
 <details>
-<summary>PlayState Functions</summary>
+<summary>PlayState Events</summary>
 <br>
 
 onRatingUpdate(event:RatingUpdateEvent)
@@ -19,8 +19,10 @@ onRatingUpdate(event:RatingUpdateEvent)
 
 onCountdown(event:CountdownEvent)
 - `event.cancel()` cancels the event.
-- `event.spritepath == string` cancels the event.
+- `event.spritepath == string` wait this looks gross
 - `event.scale`
+
+ok this format looks like ass does anyone have any ideas please and thank you
 
 </details>
 
