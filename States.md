@@ -14,9 +14,13 @@ set_downscroll(v:Bool) {return camHUD.downscroll = v;}
 function get_downscroll():Bool  {return camHUD.downscroll;}
 ```
 
+<details>
+<summary>PlayState Variables</summary>
+<br>
+
 | Variable | Type | Description |
 | ------------- | ------------- | ------------- |
-| instance | ??? | Current PlayState instance. |
+| instance | PlayState | Current PlayState instance. |
 | SONG | SwagSong | Song Metadata |
 | isStoryMode | bool | Whenever the song is being played in Story Mode. |
 | storyWeek | WeekData | The week data of the current week. |
@@ -99,6 +103,7 @@ function get_downscroll():Bool  {return camHUD.downscroll;}
 | comboRatings | array | All combo ratings. |
 | detailsText | string | unsure |
 | detailsPausedText | string | unsure |
+</details>
 
 # FreeplayState
 
