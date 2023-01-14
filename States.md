@@ -60,221 +60,45 @@ function get_downscroll():Bool  {return camHUD.downscroll;}
 | combo | int | Current combo. |
 | comboBreaks | bool | Whenever the misses should show "Combo Breaks" instead of "Misses", default value is `false`. |
 | healthBarBG | FlxSprite | Health bar background. |
-
-	/**
-	 * Health bar.
-	 */
-	public var healthBar:FlxBar;
-
-	/**
-	 * Whenever the music has been generated.
-	 */
-	public var generatedMusic:Bool = false;
-	/**
-	 * Whenever the song is currently being started.
-	 */
-	public var startingSong:Bool = false;
-
-	/**
-	 * Player's icon
-	 */
-	public var iconP1:HealthIcon;
-	/**
-	 * Opponent's icon
-	 */
-	public var iconP2:HealthIcon;
-	/**
-	 * Camera for the HUD (notes, misses).
-	 */
-	public var camHUD:HudCamera;
-	/**
-	 * Camera for the game (stages, characters)
-	 */
-	public var camGame:FlxCamera;
-	
-	/**
-	 * The player's current score.
-	 */
-	public var songScore:Int = 0;
-	/**
-	 * The player's amount of misses.
-	 */
-	public var misses:Int = 0;
-	/**
-	 * The player's accuracy (shortcut to `accuracyPressedNotes / totalAccuracyAmount`).
-	 */
-	public var accuracy(get, set):Float;
-	/**
-	 * The number of pressed notes.
-	 */
-	public var accuracyPressedNotes:Float = 0;
-	/**
-	 * The total accuracy amount.
-	 */
-	public var totalAccuracyAmount:Float = 0;
-
-	/**
-	 * FunkinText that shows your score.
-	 */
-	public var scoreTxt:FunkinText;
-	/**
-	 * FunkinText that shows your amount of misses.
-	 */
-	public var missesTxt:FunkinText;
-	/**
-	 * FunkinText that shows your accuracy.
-	 */
-	public var accuracyTxt:FunkinText;
-
-	/**
-	 * Score for the current week.
-	 */
-	public static var campaignScore:Int = 0;
-
-	/**
-	 * Camera zoom at which the game lerps to.
-	 */
-	public var defaultCamZoom:Float = 1.05;
-
-	/**
-	 * Zoom for the pixel assets.
-	 */
-	public static var daPixelZoom:Float = 6;
-
-	/**
-	 * Whenever the game is currently in a cutscene or not.
-	 */
-	public var inCutscene:Bool = false;
-
-	/**
-	 * Whenever the game should play the cutscenes. Defaults to whenever the game is currently in Story Mode or not.
-	 */
-	public var playCutscenes:Bool = isStoryMode;
-	/**
-	 * Cutscene script path.
-	 */
-	public var cutscene:String = null;
-	/**
-	 * End cutscene script path.
-	 */
-	public var endCutscene:String = null;
-
-	/**
-	 * Last rating (may be null)
-	 */
-	public var curRating:ComboRating;
-
-	/**
-	 * Timer for the start countdown
-	 */
-	public var startTimer:FlxTimer;
-
-	/**
-	 * Length of the intro countdown.
-	 */
-	public var introLength:Int = 5;
-	/**
-	 * Array of sprites for the intro.
-	 */
-	public var introSprites:Array<String> = [null, 'game/ready', "game/set", "game/go"];
-	/**
-	 * Array of sounds for the intro.
-	 */
-	public var introSounds:Array<String> = ['intro3', 'intro2', "intro1", "introGo"];
-
-	/**
-	 * Whenever the game is paused or not.
-	 */
-	public var paused:Bool = false;
-	/**
-	 * Whenever the countdown has started or not.
-	 */
-	public var startedCountdown:Bool = false;
-	/**
-	 * Whenever the game can be paused or not.
-	 */
-	public var canPause:Bool = true;
-
-	/**
-	 * Current section (can be `null` when using YoshiCrafter Engine charts).
-	 */
-	public var curSection(get, null):SwagSection;
-	/**
-	 * Format for the accuracy rating.
-	 */
-	public var accFormat:FlxTextFormat = new FlxTextFormat(0xFF888888, false, false, 0);
-	/**
-	 * Whenever the song is ending or not.
-	 */
-	public var endingSong:Bool = false;
-
-	/**
-	 * Group containing all of the combo sprites.
-	 */
-	public var comboGroup:FlxSpriteGroup;
-	/**
-	 * Array containing all of the note types names.
-	 */
-	public var noteTypesArray:Array<String> = [null];
-
-	/**
-	 * Hit window, in milliseconds. Defaults to 250ms unless changed in options.
-	 * Base game hit window is 175ms.
-	 */
-	public var hitWindow:Float = Options.hitWindow; // is calculated in create(), is safeFrames in milliseconds
-
-	@:dox(hide)
-	var __vocalOffsetViolation:Float = 0;
-
-	private function get_accuracy():Float {
-		if (accuracyPressedNotes <= 0) return -1;
-		return totalAccuracyAmount / accuracyPressedNotes;
-	}
-	private function set_accuracy(v:Float):Float {
-		if (accuracyPressedNotes <= 0)
-			accuracyPressedNotes = 1;
-		return totalAccuracyAmount = v * accuracyPressedNotes;
-	}
-	/**
-	 * All combo ratings.
-	 */
-	public var comboRatings:Array<ComboRating> = [
-		new ComboRating(0, "F", 0xFFFF4444),
-		new ComboRating(0.5, "E", 0xFFFF8844),
-		new ComboRating(0.7, "D", 0xFFFFAA44),
-		new ComboRating(0.8, "C", 0xFFFFFF44),
-		new ComboRating(0.85, "B", 0xFFAAFF44),
-		new ComboRating(0.9, "A", 0xFF88FF44),
-		new ComboRating(0.95, "S", 0xFF44FFFF),
-		new ComboRating(1, "S++", 0xFF44FFFF),
-	];
-
-	public var detailsText:String = "";
-	public var detailsPausedText:String = "";
-
-	public function updateRating() {
-		var rating = null;
-		var acc = get_accuracy();
-
-		for(e in comboRatings) {
-			if (e.percent <= acc && (rating == null || rating.percent < e.percent))
-				rating = e;
-		}
-
-		var event = scripts.event("onRatingUpdate", EventManager.get(RatingUpdateEvent).recycle(rating, curRating));
-		if (!event.cancelled)
-			curRating = event.rating;
-	}
-
-	private inline function get_maxHealth()
-		return this.maxHealth;
-	private function set_maxHealth(v:Float) {
-		if (healthBar != null && healthBar.max == this.maxHealth) {
-			healthBar.setRange(healthBar.min, v);
-		}
-		return this.maxHealth = v;
-	}
-
+| healthBar | FlxBar | Health bar. |
+| generatedMusic | bool | Whenever the music has been generated. |
+| startingSong | bool | Whenever the song is currently being started. |
+| iconP1 | HealthIcon | Player's icon. |
+| iconP2 | HealthIcon | Opponent's icon. |
+| camHUD | HudCamera | Camera for the HUD (notes, misses). |
+| camGame | FlxCamera | Camera for the game (stages, characters). |
+| songScore | int | The player's current score. |
+| misses | int | The player's amount of misses. |
+| accuracy | float | The player's accuracy (shortcut to `accuracyPressedNotes / totalAccuracyAmount`). |
+| accuracyPressedNotes | float | The number of pressed notes. |
+| totalAccuracyAmount | float | The total accuracy amount. |
+| scoreTxt | FunkinText | FunkinText that shows your score. |
+| missesTxt | FunkinText | FunkinText that shows your amount of misses. |
+| accuracyTxt | FunkinText | FunkinText that shows your accuracy. |
+| campaignScore | int | Score for the current week. |
+| defaultCamZoom | float | Camera zoom at which the game lerps to. |
+| daPixelZoom | float | Zoom for the pixel assets. |
+| inCutscene | bool | Whenever the game is currently in a cutscene or not. |
+| playCutscenes | bool | Whenever the game should play the cutscenes. Defaults to whenever the game is currently in Story Mode or not. |
+| cutscene | string | Cutscene script path. |
+| endCutscene | string | End cutscene script path. |
+| curRating | ComboRating | Last rating (may be null) |
+| startTimer | FlxTimer | Timer for the start countdown. |
+| introLength | int | Length of the intro countdown. |
+| introSprites | array | Array of sprites for the intro. |
+| introSounds | array | Array of sounds for the intro. |
+| paused | bool | Whenever the game is paused or not. |
+| startedCountdown | bool | Whenever the countdown has started or not. |
+| canPause | bool | Whenever the game can be paused or not. |
+| curSection | SwagSection | Current section (can be `null` when using YoshiCrafter Engine charts). |
+| accFormat | FlxTextFormat | Format for the accuracy rating. |
+| endingSong | bool | Whenever the song is ending or not. |
+| comboGroup | FlxSpriteGroup | Group containing all of the combo sprites. |
+| noteTypesArray | array | Array containing all of the note types names. |
+| hitWindow | float | Hit window, in milliseconds. Defaults to 250ms unless changed in options(?). Base game hit window is 175ms. |
+| comboRatings | array | All combo ratings. |
+| detailsText | string | unsure |
+| detailsPausedText | string | unsure |
 
 # FreeplayState
 
