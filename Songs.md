@@ -1,3 +1,5 @@
+THIS ENTIRE THING IS VERY OUTDATED PLEASE LOOK AWAY THANKS
+
 # The Files
 - Chart files are placed in the `/data/charts/song-name` folder.
 - JSONs are named only by their difficulties and not including the song name. (`easy.json`, `normal.json`, `hard.json`)
