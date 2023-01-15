@@ -1,30 +1,10 @@
-i have an idea don't mind this tab, this won't be finished for a while
-
-# TitleState
-
-# MainMenuState
-
-# StoryMenuState
-
 # PlayState
 
-## Functions
-
 <details>
-<summary>PlayState Events</summary>
-<br>
-
-onRatingUpdate(event:RatingUpdateEvent)
-- `event.cancel()` cancels the event.
-
-onCountdown(event:CountdownEvent)
-- `event.cancel()` cancels the event.
-- `event.spritepath == string` wait this looks gross
-- `event.scale`
-
-ok this format looks like ass does anyone have any ideas please and thank you
-
+<summary>PlayState Called Functions</summary>
+jk i got nothing for this
 </details>
+
 
 <details>
 <summary>PlayState Variables</summary>
@@ -116,7 +96,3 @@ ok this format looks like ass does anyone have any ideas please and thank you
 | detailsText | string | unsure |
 | detailsPausedText | string | unsure |
 </details>
-
-# FreeplayState
-
-# uhh others idk
