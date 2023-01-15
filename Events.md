@@ -1,6 +1,8 @@
 Events called through functions, should be simple? i think idk man i'm not even close to done lmaoo
 
-NOTE: all events can be cancelled by using `event.cancel();`
+NOTE: all events can be cancelled by using `event.cancel();` EXCEPT for when you are using `function onGetCamPos()`.
+
+# [CamMoveEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/CamMoveEvent.hx)
 
 | Events | Argument | Type | Description |
 | ---| --- | --- | --- |
