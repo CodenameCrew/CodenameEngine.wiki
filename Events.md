@@ -2,8 +2,9 @@ Events called through functions, should be simple? i think idk man i'm not even 
 
 NOTE: all events can be cancelled by using `event.cancel();` EXCEPT for when you are using `function onGetCamPos()`.
 
-# [CamMoveEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/CamMoveEvent.hx)
+# Example of usage
 
+# [CamMoveEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/CamMoveEvent.hx)
 | Argument | Type | Description |
 | --- | --- | --- |
 | position | FlxPoint | Final camera position. |
@@ -13,7 +14,6 @@ NOTE: all events can be cancelled by using `event.cancel();` EXCEPT for when you
 | focusBF | bool | Whenever the camera focuses BF more than dad. |
 
 # [CountdownEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/CountdownEvent.hx)
-
 | Argument | Type | Description |
 | --- | --- | --- |
 | swagCounter | int | At which count the countdown is. Normally goes 0-1-2-3-4 unless `PlayState.instance.introLength` is changed. |
