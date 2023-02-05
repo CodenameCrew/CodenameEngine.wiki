@@ -9,4 +9,4 @@ im prolly gonna be the main person running this so please be patient for i am no
 
 ## Resources
 - [Discord Server](https://discord.gg/engUJd9RTA)
-- Most recent builds (The [Actions Tab](https://github.com/YoshiCrafter29/CodenameEngine/actions).)
+- [Action Builds](https://github.com/YoshiCrafter29/CodenameEngine/actions)
