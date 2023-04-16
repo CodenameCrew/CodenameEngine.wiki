@@ -25,6 +25,15 @@ Speaking of file structure, here's a good example: (hopefully still updated)
    │  alphabet.xml
    │  freeplaySonglist.txt
    │  global.hx
+└─ fonts
+└─ images
+└─ music
+└─ shaders
+└─ songs
+└─ sounds
+└─ videos
+└─ fonts
+└─ week6 (yosh please remove trolol)
 ```
 ## Resources
 - [Discord Server](https://discord.gg/engUJd9RTA)
