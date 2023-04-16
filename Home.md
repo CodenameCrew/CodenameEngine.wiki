@@ -12,7 +12,7 @@ Speaking of file structure, here's a good example: (hopefully still updated)
 ```
 └─ data
    ├─ characters
-   │  └─ [character.hx](https://github.com/FNF-CNE-Devs/CodenameEngine/wiki/Cutscenes)
+   │  └─ [character.hx](https://github.com/FNF-CNE-Devs/CodenameEngine/wiki/The-Basics#characters)
    │  └─ character.xml
    ├─ charts
    ├─ config
