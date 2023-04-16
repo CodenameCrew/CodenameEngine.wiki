@@ -6,8 +6,26 @@
 
 Friday Night Funkin': Codename Engine is an engine (currently in development) that seems extensibility. Modding requires a moderate amount of `hx` and `xml` understanding.
 
-Making mods are fairly simple, and the best reference is the engine itself. The `assets` folder next to the EXE is a "mod folder", meaning it uses the same mechanics that the mod folder has.
+Making mods are fairly simple, and the best reference is the engine itself. The `assets` folder next to the EXE is a "mod folder", meaning it uses the same mechanics that the mod folder has. Please use the assets folder as a frame of reference if you are ever confused about file structure.
 
+Speaking of file structure, here's a good example: (hopefully still updated)
+```
+└─ data
+   ├─ characters
+   │ └─ character.hx
+   │ └─ character.xml
+   ├─ charts
+   ├─ config
+   ├─ dialogue
+   ├─ scripts
+   ├─ splashes
+   ├─ stages
+   ├─ titlescreen
+   ├─ weeks
+   │  alphabet.xml
+   │  freeplaySonglist.txt
+   │  global.hx
+```
 ## Resources
 - [Discord Server](https://discord.gg/engUJd9RTA)
 - [Action Builds](https://github.com/YoshiCrafter29/CodenameEngine/actions)
