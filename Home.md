@@ -8,33 +8,33 @@ Friday Night Funkin': Codename Engine is an engine (currently in development) th
 
 Making mods are fairly simple, and the best reference is the engine itself. The `assets` folder next to the EXE is a "mod folder", meaning it uses the same mechanics that the mod folder has. Please use the assets folder as a frame of reference if you are ever confused about file structure.
 
-Speaking of file structure, here's a good example: (hopefully still updated)
-```
-└─ data
-   ├─ characters
-   │  └─ [character.hx](https://github.com/FNF-CNE-Devs/CodenameEngine/wiki/The-Basics#characters)
-   │  └─ character.xml
-   ├─ charts
-   ├─ config
-   ├─ dialogue
-   ├─ scripts
-   ├─ splashes
-   ├─ stages
-   ├─ titlescreen
-   ├─ weeks
-   │  alphabet.xml
-   │  freeplaySonglist.txt
-   │  global.hx
-└─ fonts
-└─ images
-└─ music
-└─ shaders
-└─ songs
-└─ sounds
-└─ videos
-└─ fonts
-└─ week6 (yosh please remove trolol)
-```
+## File Structure / Table of Contents
+
+- Mod Folder
+  - data
+    - characters
+      - [`character.hx`](https://github.com/FNF-CNE-Devs/CodenameEngine/wiki/The-Basics#characters)
+      - [`character.xml`](https://github.com/FNF-CNE-Devs/CodenameEngine/wiki/The-Basics#characters)
+    - charts
+    - config
+    - dialogue
+    - scripts
+    - splashes
+    - stages
+    - titlescreen
+    - weeks
+    - `alphabet.xml`
+    - `freeplaySonglist.txt`
+    - `global.hx`
+- fonts
+- images
+- music
+- shaders
+- songs
+- sounds
+- videos
+- week6 (yosh please remove trolol)
+
 ## Resources
 - [Discord Server](https://discord.gg/engUJd9RTA)
 - [Action Builds](https://github.com/YoshiCrafter29/CodenameEngine/actions)
