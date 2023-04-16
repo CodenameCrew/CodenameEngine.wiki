@@ -26,14 +26,14 @@ Making mods are fairly simple, and the best reference is the engine itself. The 
     - `alphabet.xml`
     - `freeplaySonglist.txt`
     - `global.hx`
-- fonts
-- images
-- music
-- shaders
-- songs
-- sounds
-- videos
-- week6 (yosh please remove trolol)
+  - fonts
+  - images
+  - music
+  - shaders
+  - songs
+  - sounds
+  - videos
+  - week6 (yosh please remove trolol)
 
 ## Resources
 - [Discord Server](https://discord.gg/engUJd9RTA)
