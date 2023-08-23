@@ -4,6 +4,11 @@ NOTE: all events can be cancelled by using `event.cancel();` EXCEPT for when you
 
 # Example of usage
 
+# [AmountEvent](https://github.com/FNF-CNE-Devs/CodenameEngine/blob/main/source/funkin/backend/scripting/events/AmountEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| amount | Int | Amount lmao |
+
 # [CamMoveEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/CamMoveEvent.hx)
 | Argument | Type | Description |
 | --- | --- | --- |
