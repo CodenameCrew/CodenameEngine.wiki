@@ -57,6 +57,7 @@ Making mods are fairly simple, and the best reference is the engine itself. The 
       - song
         - `Inst.ogg`
         - `Voices.ogg`
+      - `cutscene.hx`
       - `meta.json`
   - sounds
   - videos
