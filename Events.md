@@ -35,6 +35,16 @@ NOTE: all events can be cancelled by using `event.cancel();` EXCEPT for when you
 | danced | bool |  |
 
 # [DirectionAnimEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/DirectionAnimEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| animName | string | Default animation that will be played. |
+| direction | int | In which direction the animation will be played. |
+| suffix | string | The suffix of the animation (ex: `"-alt"`) - Defaults to `""`. |
+| context | PlayAnimContext | Context of the animation. Is either equal to `SING` or `MISS`. |
+| reversed | bool | Whenever the animation will play reversed or not. |
+| frame | int | At what frame the animation will start playing. |
+| animName | string | Default animation that will be played. |
+| force | bool | Whether to force the animation. |
 
 # [InputSystemEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/InputSystemEvent.hx)
 
