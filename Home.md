@@ -1,6 +1,6 @@
-⚠️ trying to work on this outdated shit, if you are confused about anything lmk (`WizardMantis#8325`) and i'll try to explain it here
+⚠️ trying to work on this outdated shit, if you are confused about anything lmk (`@wizardmantis441`) on both twitter or discord and i'll try to explain it here
 
-⚠️ NOTE: I've noticed a SHIT ton of people in the psych server just looking at this engine for 10 seconds and going "yeah this is shit", if you are one of these people and actually want to learn, DM `WizardMantis#8325` (that's me :D), i've been following this project since its beginning and would love to fill you in. if you see any issues with it PLEASE create a github issue, that's what they are for 🙏 
+⚠️ NOTE: I've noticed a SHIT ton of people in the psych server just looking at this engine for 10 seconds and going "yeah this is shit", if you are one of these people and actually want to learn, DM `@wizardmantis441` (that's me :D), i've been following this project since its beginning and would love to fill you in. if you see any issues with it PLEASE create a github issue, that's what they are for 🙏 
 
 ## Welcome to the Codename Engine wiki!
 
@@ -16,9 +16,17 @@ Making mods are fairly simple, and the best reference is the engine itself. The 
       - [`character.hx`](https://github.com/FNF-CNE-Devs/CodenameEngine/wiki/The-Basics#characters)
       - [`character.xml`](https://github.com/FNF-CNE-Devs/CodenameEngine/wiki/The-Basics#characters)
     - charts
+      - script.hx (DEPRECATED!!!)
     - config
+      - credits.xml
+      - discord.json
+      - menuItems.txt
+      - options.xml
     - dialogue
-    - scripts
+      - boxes
+        - dialogue-box.xml
+      - characters
+        - dialogue-character.xml
     - splashes
     - stages
     - titlescreen
