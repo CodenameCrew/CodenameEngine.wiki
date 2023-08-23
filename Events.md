@@ -59,6 +59,15 @@ nothing yet :/
 | --- | --- | --- |
 | event | ChartEvent | I have seen the word "event" too many times. |
 
+# [FreeplayAlphaUpdateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/FreeplayAlphaUpdateEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| idleAlpha | float | The alpha when nothing is playing and isn't selected. |
+| idlePlayingAlpha | float | The alpha when something is playing and isn't selected. |
+| selectedAlpha | float | The alpha when nothing is playing and selected. |
+| selectedPlayeingAlpha | float | The alpha when something is playing and selected. |
+| lerp | float | The lerp of the alpha. |
+
 # [InputSystemEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/InputSystemEvent.hx)
 
 # [MenuChangeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/MenuChangeEvent.hx)
