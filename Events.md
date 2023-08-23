@@ -46,6 +46,12 @@ NOTE: all events can be cancelled by using `event.cancel();` EXCEPT for when you
 | animName | string | Default animation that will be played. |
 | force | bool | Whether to force the animation. |
 
+# [DiscordPresenceUpdateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/DiscordPresenceUpdateEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| presenceData | DiscordPresenceOptions OR Dynamic | Object containing all of the data for the presence. |
+
+
 # [InputSystemEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/InputSystemEvent.hx)
 
 # [MenuChangeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/MenuChangeEvent.hx)
