@@ -2,14 +2,14 @@ Events called through functions, should be simple? i think idk man i'm not even 
 
 NOTE: all events can be cancelled by using `event.cancel();` EXCEPT for when you are using `function onGetCamPos()`.
 
-# Example of usage
+# Example of Usage
 
 # [AmountEvent](https://github.com/FNF-CNE-Devs/CodenameEngine/blob/main/source/funkin/backend/scripting/events/AmountEvent.hx)
 | Argument | Type | Description |
 | --- | --- | --- |
 | amount | Int | Amount lmao |
 
-# [CamMoveEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/CamMoveEvent.hx)
+# [CamMoveEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/CamMoveEvent.hx)
 | Argument | Type | Description |
 | --- | --- | --- |
 | position | FlxPoint | Final camera position. |
@@ -18,7 +18,7 @@ NOTE: all events can be cancelled by using `event.cancel();` EXCEPT for when you
 | ratio | float | Ratio for lerping between Dad and BF. (0 = Focused on dad, 0.5 = Half way, 1 = Focused on BF |
 | focusBF | bool | Whenever the camera focuses BF more than dad. |
 
-# [CountdownEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/CountdownEvent.hx)
+# [CountdownEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/CountdownEvent.hx)
 | Argument | Type | Description |
 | --- | --- | --- |
 | swagCounter | int | At which count the countdown is. Normally goes 0-1-2-3-4 unless `PlayState.instance.introLength` is changed. |
@@ -31,40 +31,40 @@ NOTE: all events can be cancelled by using `event.cancel();` EXCEPT for when you
 | spriteTween | FlxTween | Created tween for the sprite, only available in `onPostCountdown`. |
 | sound | FlxSound | Created sound, only available in `onPostCountdown`. |
 
-# [DanceEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/DanceEvent.hx) 
+# [DanceEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/DanceEvent.hx) 
 
-# [DirectionAnimEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/DirectionAnimEvent.hx)
+# [DirectionAnimEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/DirectionAnimEvent.hx)
 
-# [InputSystemEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/InputSystemEvent.hx)
+# [InputSystemEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/InputSystemEvent.hx)
 
-# [MenuChangeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/MenuChangeEvent.hx)
+# [MenuChangeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/MenuChangeEvent.hx)
 
-# [MenuChangeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/MenuChangeEvent.hx)
+# [MenuChangeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/MenuChangeEvent.hx)
 
-# [NameEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/NameEvent.hx)
+# [NameEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NameEvent.hx)
 
-# [NoteCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/NoteCreationEvent.hx)
+# [NoteCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteCreationEvent.hx)
 
-# [NoteCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/NoteCreationEvent.hx)
+# [NoteCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteCreationEvent.hx)
 
-# [NoteUpdateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/NoteUpdateEvent.hx)
+# [NoteUpdateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteUpdateEvent.hx)
 
-# [PauseCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/PauseCreationEvent.hx)
+# [PauseCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/PauseCreationEvent.hx)
 
-# [PlayAnimEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/PlayAnimEvent.hx)
+# [PlayAnimEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/PlayAnimEvent.hx)
 
-# [PointEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/PointEvent.hx)
+# [PointEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/PointEvent.hx)
 
-# [RatingUpdateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/RatingUpdateEvent.hx)
+# [RatingUpdateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/RatingUpdateEvent.hx)
 
-# [ResizeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/ResizeEvent.hx)
+# [ResizeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/ResizeEvent.hx)
 
-# [SimpleNoteEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/SimpleNoteEvent.hx)
+# [SimpleNoteEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/SimpleNoteEvent.hx)
 
-# [StateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/StateEvent.hx)
+# [StateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/StateEvent.hx)
 
-# [StrumCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/StrumCreationEvent.hx)
+# [StrumCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/StrumCreationEvent.hx)
 
-# [WeekSelectEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/scripting/events/WeekSelectEvent.hx)
+# [WeekSelectEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/WeekSelectEvent.hx)
 
 unfinished obv lmao
