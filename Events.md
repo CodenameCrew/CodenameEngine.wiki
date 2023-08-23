@@ -7,14 +7,14 @@ NOTE: all events can be cancelled by using `event.cancel();` EXCEPT for when you
 # [AmountEvent](https://github.com/FNF-CNE-Devs/CodenameEngine/blob/main/source/funkin/backend/scripting/events/AmountEvent.hx)
 | Argument | Type | Description |
 | --- | --- | --- |
-| amount | Int | Amount lmao |
+| amount | int | Amount lmao |
 
 # [CamMoveEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/CamMoveEvent.hx)
 | Argument | Type | Description |
 | --- | --- | --- |
 | position | FlxPoint | Final camera position. |
 | strumLine | StrumLine | Currently focused strumline. |
-| focusedCharacters | Int | Number of focused characters. |
+| focusedCharacters | int | Number of focused characters. |
 
 # [CountdownEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/CountdownEvent.hx)
 | Argument | Type | Description |
@@ -30,6 +30,9 @@ NOTE: all events can be cancelled by using `event.cancel();` EXCEPT for when you
 | sound | FlxSound | Created sound, only available in `onPostCountdown`. |
 
 # [DanceEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/DanceEvent.hx) 
+| Argument | Type | Description |
+| --- | --- | --- |
+| danced | bool |  |
 
 # [DirectionAnimEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/DirectionAnimEvent.hx)
 
