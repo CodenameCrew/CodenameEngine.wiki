@@ -51,6 +51,8 @@ NOTE: all events can be cancelled by using `event.cancel();` EXCEPT for when you
 | --- | --- | --- |
 | presenceData | DiscordPresenceOptions OR Dynamic | Object containing all of the data for the presence. |
 
+# [DrawEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/DrawEvent.hx)
+nothing yet :/
 
 # [InputSystemEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/InputSystemEvent.hx)
 
