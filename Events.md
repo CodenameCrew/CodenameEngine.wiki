@@ -13,10 +13,8 @@ NOTE: all events can be cancelled by using `event.cancel();` EXCEPT for when you
 | Argument | Type | Description |
 | --- | --- | --- |
 | position | FlxPoint | Final camera position. |
-| bfCamPos | FlxPoint | Boyfriend's camera position. |
-| dadCamPos | FlxPoint | Dad's camera position. |
-| ratio | float | Ratio for lerping between Dad and BF. (0 = Focused on dad, 0.5 = Half way, 1 = Focused on BF |
-| focusBF | bool | Whenever the camera focuses BF more than dad. |
+| strumLine | StrumLine | Currently focused strumline. |
+| focusedCharacters | Int | Number of focused characters. |
 
 # [CountdownEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/CountdownEvent.hx)
 | Argument | Type | Description |
