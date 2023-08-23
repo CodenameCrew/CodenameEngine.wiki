@@ -77,6 +77,13 @@ nothing yet :/
 | coopMode | bool | Whether coop mode is enabled. |
 
 # [InputSystemEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/InputSystemEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| pressed | array<bool> | Array containing whenever a specific control is pressed or not. For example, `pressed[0]` will return whenever the left strum was pressed. |
+| justPressed‎ | array<bool> | Array containing whenever a specific control is pressed (not hold) this frame or not. For example, `justPressed[0]` will return whenever the left strum was just pressed. |
+| justReleased | array<bool> | Array containing whenever a specific control was released this frame or not. For example, `justReleased[0]` will return whenever the left strum was just released. |
+| strumLine | StrumLine | Strumline in which the input is being processed. |
+| strumLineID | int | ID of the Strumline. |
 
 # [MenuChangeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/MenuChangeEvent.hx)
 
