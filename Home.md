@@ -16,21 +16,31 @@ Making mods are fairly simple, and the best reference is the engine itself. The 
       - [`character.hx`](https://github.com/FNF-CNE-Devs/CodenameEngine/wiki/The-Basics#characters)
       - [`character.xml`](https://github.com/FNF-CNE-Devs/CodenameEngine/wiki/The-Basics#characters)
     - charts
-      - script.hx (DEPRECATED!!!)
+      - `script.hx` (DEPRECATED!!!)
     - config
-      - credits.xml
-      - discord.json
-      - menuItems.txt
-      - options.xml
+      - `credits.xml`
+      - `discord.json`
+      - `menuItems.txt`
+      - `options.xml`
     - dialogue
       - boxes
-        - dialogue-box.xml
+        - `dialogue-box.xml`
       - characters
-        - dialogue-character.xml
+        - `dialogue-character.xml`
     - splashes
+      - `splash.xml`
     - stages
+      - `stage.hx`
+      - `stage.xml`
     - titlescreen
+      - `introText.txt`
+      - `titlescreen.xml`
     - weeks
+      - characters
+        - `week-character.xml`
+      - weeks
+        - `your-week.xml`
+      - `weeks.txt`
     - `alphabet.xml`
     - `freeplaySonglist.txt`
     - `global.hx`
