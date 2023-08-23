@@ -54,6 +54,11 @@ NOTE: all events can be cancelled by using `event.cancel();` EXCEPT for when you
 # [DrawEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/DrawEvent.hx)
 nothing yet :/
 
+# [EventGameEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/EventGameEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| event | ChartEvent | I have seen the word "event" too many times. |
+
 # [InputSystemEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/InputSystemEvent.hx)
 
 # [MenuChangeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/MenuChangeEvent.hx)
