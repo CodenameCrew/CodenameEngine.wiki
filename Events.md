@@ -68,6 +68,14 @@ nothing yet :/
 | selectedPlayeingAlpha | float | The alpha when something is playing and selected. |
 | lerp | float | The lerp of the alpha. |
 
+# [FreeplaySongSelectEvent‎](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/FreeplaySongSelectEvent‎.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| song | string | Song name that is about to be played. |
+| difficulty | string | Difficulty name. |
+| opponentMode | bool | Whether opponent mode is enabled. |
+| coopMode | bool | Whether coop mode is enabled. |
+
 # [InputSystemEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/InputSystemEvent.hx)
 
 # [MenuChangeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/MenuChangeEvent.hx)
