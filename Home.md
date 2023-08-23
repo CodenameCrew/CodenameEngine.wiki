@@ -49,6 +49,15 @@ Making mods are fairly simple, and the best reference is the engine itself. The 
   - music
   - shaders
   - songs
+    - your-song
+      - charts
+        - `chart.json`
+      - scripts
+        - `script.hx`
+      - song
+        - `Inst.ogg`
+        - `Voices.ogg`
+      - `meta.json`
   - sounds
   - videos
   - week6 (yosh please remove trolol)
