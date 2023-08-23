@@ -93,9 +93,10 @@ nothing yet :/
 | change | int | Amount of change. |
 | playMenuSFX | bool | If the menu SFX should be played. |
 
-# [MenuChangeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/MenuChangeEvent.hx)
-
 # [NameEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NameEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| name | string | Name! |
 
 # [NoteCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteCreationEvent.hx)
 
