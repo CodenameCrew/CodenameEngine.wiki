@@ -99,8 +99,17 @@ nothing yet :/
 | name | string | Name! |
 
 # [NoteCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteCreationEvent.hx)
-
-# [NoteCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteCreationEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| note | Note | The note being created. |
+| strumID | int | ID of the strum. |
+| noteType | string | Note Type (ex. `"Hurt Note"`). |
+| noteTypeID | int | ID of the Note Type. |
+| strumLineID | int | ID of the strumline the note is made for. |
+| mustHit | bool | If the note needs to be hit by the player. |
+| noteSprite | string | Note sprite. |
+| noteScale | float | Note scale. |
+| animSuffix | string | Sing animation suffix. `"-alt"` for alt anim or `""` for normal notes.|
 
 # [NoteUpdateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteUpdateEvent.hx)
 
