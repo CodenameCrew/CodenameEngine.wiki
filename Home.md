@@ -16,7 +16,7 @@ Making mods are fairly simple, and the best reference is the engine itself. The 
       - [`character.hx`](https://github.com/FNF-CNE-Devs/CodenameEngine/wiki/The-Basics#characters)
       - [`character.xml`](https://github.com/FNF-CNE-Devs/CodenameEngine/wiki/The-Basics#characters)
     - charts
-      - `script.hx` (DEPRECATED!!!)
+      - `global-script.hx` (DEPRECATED!!!)
     - config
       - `credits.xml`
       - `discord.json`
@@ -59,6 +59,7 @@ Making mods are fairly simple, and the best reference is the engine itself. The 
         - `Voices.ogg`
       - `cutscene.hx`
       - `meta.json`
+    - `global-script.hx`
   - sounds
   - videos
   - week6 (yosh please remove trolol)
