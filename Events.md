@@ -86,6 +86,12 @@ nothing yet :/
 | strumLineID | int | ID of the Strumline. |
 
 # [MenuChangeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/MenuChangeEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| oldValue | int | Value before the change. |
+| value | int | Value after the change. |
+| change | int | Amount of change. |
+| playMenuSFX | bool | If the menu SFX should be played. |
 
 # [MenuChangeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/MenuChangeEvent.hx)
 
