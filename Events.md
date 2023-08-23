@@ -111,7 +111,9 @@ nothing yet :/
 | noteScale | float | Note scale. |
 | animSuffix | string | Sing animation suffix. `"-alt"` for alt anim or `""` for normal notes.|
 
-# [NoteUpdateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteUpdateEvent.hx)
+# [NoteHitEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteHitEvent.hx)
+
+# [NoteMissEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteMissEvent.hx)
 
 # [PauseCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/PauseCreationEvent.hx)
 
