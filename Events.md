@@ -2,7 +2,12 @@ Events called through functions, should be simple? i think idk man i'm not even 
 
 NOTE: all events can be cancelled by using `event.cancel();` EXCEPT for when you are using `function onGetCamPos()`.
 
-# Example of Usage
+## Example of Usage
+```hx
+function onPlayerHit(event:NoteHitEvent) {
+  event.animSuffix = "-alt"; // each note hit plays `animation`-alt
+}
+```
 
 # [AmountEvent](https://github.com/FNF-CNE-Devs/CodenameEngine/blob/main/source/funkin/backend/scripting/events/AmountEvent.hx)
 | Argument | Type | Description |
