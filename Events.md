@@ -6,6 +6,7 @@ NOTE: all events can be cancelled by using `event.cancel();` EXCEPT for when you
 ```hx
 function onPlayerHit(event:NoteHitEvent) {
   event.animSuffix = "-alt"; // each note hit plays `animation`-alt
+  event.preventStrumGlow(); // example of using a function
 }
 ```
 
