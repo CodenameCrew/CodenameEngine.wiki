@@ -167,6 +167,48 @@ nothing yet :/
 | set_character | FUNCTION | Sets the character. |
 
 # [NoteMissEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteMissEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| animCancelled | bool |  |
+| deleteNote | bool |  |
+| stunned | bool |  |
+| resetCombo | bool |  |
+| playMissSound | bool |  |
+| note | Note | The missed note. |
+| score | int |  |
+| misses | int |  |
+| muteVocals | bool |  |
+| healthGain | float | The amount of health that'll be gained from missing that note. If called from `onPlayerMiss`, the value will be negative. |
+| missSound | string |  |
+| missVolume | float |  |
+| ghostMiss | bool |  |
+| gfSad | bool |  |
+| gfSadAnim | string |  |
+| forceGfAnim | bool |  |
+| forceAnim | bool | If the animation should be forced to play. |
+| animSuffix | string | Suffix of the animation. "miss" for miss notes, "-alt" for alt notes, "" for normal ones. |
+| character | Character | Character that missed the note. |
+| characters | array<Character> | Characters that missed the note. |
+| playerID | int |  |
+| noteType | string | Note Type name. (null if default note) |
+| direction | int | Direction of the miss (0 = Left, 1 = Down, 2 = Up, 3 = Right) |
+| accuracy | float | Accuracy gained from pressing this note. From 0 to 1. null means no accuracy is gained. |
+| preventMissSound | FUNCTION | Prevents the miss sound from played. |
+| cancelMissSound | FUNCTION | Prevents the miss sound from played. |
+| preventResetCombo | FUNCTION | Prevents the combo from being reset. |
+| cancelResetCombo | FUNCTION | Prevents the combo from being reset. |
+| preventStunned | FUNCTION | Prevents the default sing animation from being played. |
+| cancelStunned | FUNCTION | Prevents the default sing animation from being played. |
+| preventAnim | FUNCTION | Prevents the default sing animation from being played. |
+| cancelAnim | FUNCTION | Prevents the default sing animation from being played. |
+| preventDeletion | FUNCTION | Prevents the note from being deleted. |
+| cancelDeletion | FUNCTION | Prevents the note from being deleted. |
+| preventVocalsUnmute | FUNCTION | Prevents the vocals volume from being set to 1 after pressing the note. |
+| cancelVocalsUnmute | FUNCTION | Prevents the vocals volume from being set to 1 after pressing the note. |
+| preventVocalsMute | FUNCTION | Prevents the vocals volume from being muted in case its a parameter of `onPlayerMiss`. |
+| cancelVocalsMute | FUNCTION | Prevents the vocals volume from being muted in case its a parameter of `onPlayerMiss`. |
+| get_character | FUNCTION | Returns the character. |
+| set_character | FUNCTION | Sets the character. |
 
 # [PauseCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/PauseCreationEvent.hx)
 
