@@ -117,6 +117,53 @@ nothing yet :/
 | animSuffix | string | Sing animation suffix. `"-alt"` for alt anim or `""` for normal notes.|
 
 # [NoteHitEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteHitEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| animCancelled | bool |  |
+| strumGlowCancelled | bool |  |
+| deleteNote | bool |  |
+| unmuteVocals | bool |  |
+| enableCamZooming | bool |  |
+| autoHitLastSustain | bool |  |
+| misses | bool |  |
+| countAsCombo | bool |  |
+| countScore | bool |  |
+| showRating | bool |  |
+| note | Note | The note that was pressed. |
+| character | Character | Character that pressed the note. |
+| characters | array<Character> | Characters that pressed the note. |
+| player | bool | Whether the Character is a player. |
+| noteType | string | The Note Type name. Is null if default note. |
+| animSuffix | string | Suffix of the animation. "-alt" for alt notes, "" for normal ones. |
+| ratingPrefix | string | Prefix of the rating sprite path. Defaults to "game/score/". |
+| ratingSuffix | string | Suffix of the rating sprite path. |
+| direction | int | Direction of the press (0 = Left, 1 = Down, 2 = Up, 3 = Right) |
+| score | int | Score gained after pressing the note. |
+| accuracy | float | Accuracy gained from pressing this note. From 0 to 1. `null` means no accuracy is gained. |
+| healthGain | float | The amount of health that'll be gained from pressing that note. If called from `onPlayerMiss`, the value will be negative. |
+| rating | string | Rating name. Defaults to "sick", "good", "bad" and "shit". Customizable. |
+| showSplash | bool | Whether a splash should be shown when the note is hit. |
+| numScale | float | Scale of combo numbers. |
+| numAntialiasing | bool | Whether antialiasing should be enabled on combo numbers. |
+| ratingScale | float | Scale of ratings. |
+| ratingAntialiasing | bool | Whether antialiasing should be enabled on ratings. |
+| forceAnim | bool | Whether the animation should be forced to play. |
+| preventAnim | FUNCTION | Prevents the default sing animation from being played. |
+| cancelAnim | FUNCTION | Prevents the default sing animation from being played. |
+| preventDeletion | FUNCTION | Prevents the note from being deleted. |
+| cancelDeletion | FUNCTION | Prevents the note from being deleted. |
+| preventVocalsUnmute | FUNCTION | Prevents the vocals volume from being set to 1 after pressing the note. |
+| cancelVocalsUnmute | FUNCTION | Prevents the vocals volume from being set to 1 after pressing the note. |
+| preventVocalsMute | FUNCTION | Prevents the vocals volume from being muted in case its a parameter of `onPlayerMiss`. |
+| cancelVocalsMute | FUNCTION | Prevents the vocals volume from being muted in case its a parameter of `onPlayerMiss`. |
+| preventCamZooming | FUNCTION | Prevents the camera bump from enabling. |
+| cancelCamZooming | FUNCTION | Prevents the camera bump from enabling. |
+| preventLastSustainHit | FUNCTION | Prevents the sustain tail (the last one) from being automatically hit when the sustain before it is hit. |
+| cancelLastSustainHit | FUNCTION | Prevents the sustain tail (the last one) from being automatically hit when the sustain before it is hit. |
+| preventStrumGlow | FUNCTION | Prevents the strum from glowing after this note has been pressed. |
+| cancelStrumGlow | FUNCTION | Prevents the strum from glowing after this note has been pressed. |
+| get_character | FUNCTION | Returns the character. |
+| set_character | FUNCTION | Sets the character. |
 
 # [NoteMissEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteMissEvent.hx)
 
