@@ -259,6 +259,9 @@ nothing yet :/
 | oldHeight | int | Old height. May be `null`. |
 
 # [SimpleNoteEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/SimpleNoteEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| note | Note | The affected note. |
 
 # [StateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/StateEvent.hx)
 
