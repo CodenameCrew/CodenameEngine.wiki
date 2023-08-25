@@ -224,6 +224,10 @@ nothing yet :/
 | cancelPositionUpdate | FUNCTION | Cancels the note position update (note will freeze). |
 
 # [PauseCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/PauseCreationEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| music | string | The music to be played. |
+| options | array<string> | The list of options. |
 
 # [PlayAnimEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/PlayAnimEvent.hx)
 
