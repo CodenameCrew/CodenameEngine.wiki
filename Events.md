@@ -239,6 +239,10 @@ nothing yet :/
 | context | PlayAnimContext | The context of the animation. |
 
 # [PointEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/PointEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| x | Float | X position. |
+| y | Float | Y position. |
 
 # [RatingUpdateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/RatingUpdateEvent.hx)
 
