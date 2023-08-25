@@ -264,9 +264,22 @@ nothing yet :/
 | note | Note | The affected note. |
 
 # [StateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/StateEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| note | Note | The affected note. |
+
+# [StageNodeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/StageNodeEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| stage | Stage | The stage instance. |
+| node | access | The node being parsed. |
+| sprite | dynamic | The parsed sprite. |
+| name | string | The name of the node. Shortcut to `event.node.name`. |
+
+# [StageXMLEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/StageXMLEvent.hx)
 
 # [StrumCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/StrumCreationEvent.hx)
 
 # [WeekSelectEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/WeekSelectEvent.hx)
 
-unfinished obv lmao
+dm @wizardmantis441 if anything needs to be updated thanks bestie
