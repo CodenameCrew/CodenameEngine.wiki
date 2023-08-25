@@ -251,6 +251,12 @@ nothing yet :/
 | oldRating | ComboRating | Old combo. May be `null`. |
 
 # [ResizeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/ResizeEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| width | int | New width. |
+| height | int | New height. |
+| oldWidth | int | Old width. May be `null`. |
+| oldHeight | int | Old height. May be `null`. |
 
 # [SimpleNoteEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/SimpleNoteEvent.hx)
 
