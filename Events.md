@@ -298,5 +298,9 @@ nothing yet :/
 # [WeekSelectEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/WeekSelectEvent.hx)
 | Argument | Type | Description |
 | --- | --- | --- |
+| week | WeekData | The week to be selected. |
+| difficulty | string | The difficulty that has been selected. |
+| weekID | int | Which week was selected. Goes from 0 to `weeks.length - 1`. |
+| difficultyID | int | Which difficulty was selected. Goes from 0 to `difficulties.length - 1`. |
 
 dm @wizardmantis441 if anything needs to be updated thanks bestie
