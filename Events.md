@@ -263,11 +263,6 @@ nothing yet :/
 | --- | --- | --- |
 | note | Note | The affected note. |
 
-# [StateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/StateEvent.hx)
-| Argument | Type | Description |
-| --- | --- | --- |
-| note | Note | The affected note. |
-
 # [StageNodeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/StageNodeEvent.hx)
 | Argument | Type | Description |
 | --- | --- | --- |
@@ -284,8 +279,24 @@ nothing yet :/
 | sprite | dynamic | The parsed sprite. |
 | elems | array<access> | The parsed object. (note: look into this, i'm not sure) |
 
+# [StateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/StateEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| substate | FlxState | The substate about to be opened/closed. |
+
 # [StrumCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/StrumCreationEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| strum | Strum | The strum being created. |
+| player | int | The player ID. |
+| strumID | int | The strum ID, for the sprite. |
+| animPrefix | string | The prefix of the animation (`left` = `arrowLEFT`, `left press`, `left confirm`). |
+| sprite | string | The path of the sprite, default is "`game/notes/default`". |
+| preventAnimation | FUNCTION | Cancels the animation that makes the strum "land" in the strumline. |
+| cancelAnimation | FUNCTION | Cancels the animation that makes the strum "land" in the strumline. |
 
 # [WeekSelectEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/WeekSelectEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
 
 dm @wizardmantis441 if anything needs to be updated thanks bestie
