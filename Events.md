@@ -210,6 +210,19 @@ nothing yet :/
 | get_character | FUNCTION | Returns the character. |
 | set_character | FUNCTION | Sets the character. |
 
+# [NoteUpdateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteUpdateEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| note | Note | The note being updated. |
+| elapsed | float | The time since the last frame. |
+| strum | Strum | The note's strum. |
+| preventWindowUpdate | FUNCTION | Cancels the hit window update. |
+| cancelWindowUpdate | FUNCTION | Cancels the hit window update. |
+| preventAutoCPUHit | FUNCTION | Cancels the automatic CPU hit. |
+| cancelAutoCPUHit | FUNCTION | Cancels the automatic CPU hit. |
+| preventPositionUpdate | FUNCTION | Cancels the note position update (note will freeze). |
+| cancelPositionUpdate | FUNCTION | Cancels the note position update (note will freeze). |
+
 # [PauseCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/PauseCreationEvent.hx)
 
 # [PlayAnimEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/PlayAnimEvent.hx)
