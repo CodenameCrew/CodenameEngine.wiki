@@ -241,10 +241,14 @@ nothing yet :/
 # [PointEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/PointEvent.hx)
 | Argument | Type | Description |
 | --- | --- | --- |
-| x | Float | X position. |
-| y | Float | Y position. |
+| x | float | X position. |
+| y | float | Y position. |
 
 # [RatingUpdateEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/RatingUpdateEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| rating | ComboRating | New combo. |
+| oldRating | ComboRating | Old combo. May be `null`. |
 
 # [ResizeEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/ResizeEvent.hx)
 
