@@ -230,6 +230,13 @@ nothing yet :/
 | options | array<string> | The list of options. |
 
 # [PlayAnimEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/PlayAnimEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| animName | string | The name of the animation. |
+| force | bool | If the animation should be forced. |
+| reverse | bool | If the animation should be played in reverse. |
+| startingFrame | int | Which frame the animation will start playing. |
+| context | PlayAnimContext | The context of the animation. |
 
 # [PointEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/PointEvent.hx)
 
