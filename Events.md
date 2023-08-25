@@ -277,6 +277,12 @@ nothing yet :/
 | name | string | The name of the node. Shortcut to `event.node.name`. |
 
 # [StageXMLEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/StageXMLEvent.hx)
+| Argument | Type | Description |
+| --- | --- | --- |
+| stage | Stage | The stage instance. |
+| xml | access | The xml. |
+| sprite | dynamic | The parsed sprite. |
+| elems | array<access> | The parsed object. (note: look into this, i'm not sure) |
 
 # [StrumCreationEvent](https://github.com/YoshiCrafter29/CodenameEngine/blob/main/source/funkin/backend/scripting/events/StrumCreationEvent.hx)
 
