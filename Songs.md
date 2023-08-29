@@ -1,4 +1,21 @@
-THIS ENTIRE THING IS VERY OUTDATED PLEASE LOOK AWAY THANKS
+# File Path Example
+```
+songs
+  - charts
+    - easy.json
+    - normal.json
+    - hard.json
+    - erect.json
+  - scripts
+    - your-script.hx
+  - song
+    - Inst.ogg
+    - Voices.ogg
+    - Inst-erect.ogg
+    - Voices-erect.ogg
+  - meta.json
+  - cutscene.hx
+```
 
 # The Files
 - Chart files are placed in the `songs/song-name/charts` folder. (ex. `songs/bopeebo/charts/hard.json`)
