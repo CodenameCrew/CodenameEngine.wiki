@@ -3,15 +3,15 @@
 songs
   - charts
     - easy.json
-    - normal.json
-    - hard.json
     - erect.json
+    - hard.json
+    - normal.json
   - scripts
     - your-script.hx
   - song
     - Inst.ogg
-    - Voices.ogg
     - Inst-erect.ogg
+    - Voices.ogg
     - Voices-erect.ogg
   - meta.json
   - cutscene.hx
