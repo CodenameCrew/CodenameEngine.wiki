@@ -46,6 +46,7 @@ Making mods are fairly simple, and the best reference is the engine itself. The 
     - `global.hx`
   - fonts
   - images
+  - models
   - music
   - shaders
   - songs
