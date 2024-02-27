@@ -8,6 +8,8 @@ Friday Night Funkin': Codename Engine is a WIP engine that focuses on extensibil
 
 Making mods are fairly simple, and the best reference is the engine itself. The `assets` folder next to the EXE is a "mod folder", meaning it uses the same mechanics that the mod folder has. Please use the assets folder as a frame of reference if you are ever confused about file structure.
 
+The engine has also got an automatic generated documentation formatted like [Haxe's API](https://api.haxe.org) that will get updated on every important engine's update, you can find it [here](https://fnf-cne-devs.github.io/docs/)!
+
 ## File Structure / Table of Contents
 
 - Mod Folder
