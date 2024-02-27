@@ -1,1 +1,0 @@
-NOTE: If you downloaded the source code, there's automatically generating documentation formatted like [Haxe's API](https://api.haxe.org), open `pages/index.html`.
