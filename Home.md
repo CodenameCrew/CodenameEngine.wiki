@@ -70,5 +70,6 @@ The engine has also got an automatic generated documentation formatted like [Hax
   - week6 (yosh please remove trolol)
 
 ## Resources
-- [Discord Server](https://discord.gg/engUJd9RTA)
+- [Engine's API](https://fnf-cne-devs.github.io/docs/)
 - [Action Builds](https://github.com/YoshiCrafter29/CodenameEngine/actions)
+- [Discord Server](https://discord.gg/engUJd9RTA)
