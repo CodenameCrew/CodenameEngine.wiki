@@ -60,7 +60,9 @@ The engine has also got an automatic generated documentation formatted like [Hax
       - song
         - `Inst.ogg`
         - `Voices.ogg`
+      - `events.json`
       - `cutscene.hx`
+      - `dialogue.xml`
       - `meta.json`
     - `global-script.hx`
   - sounds
