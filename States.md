@@ -49,3 +49,23 @@ draw([DrawEvent](https://github.com/FNF-CNE-Devs/CodenameEngine/blob/main/source
 postDraw([DrawEvent](https://github.com/FNF-CNE-Devs/CodenameEngine/blob/main/source/funkin/backend/scripting/events/DrawEvent.hx))
 
 onEvent([EventGameEvent](https://github.com/FNF-CNE-Devs/CodenameEngine/blob/main/source/funkin/backend/scripting/events/EventGameEvent.hx))
+
+onGameOver([GameOverEvent](https://github.com/FNF-CNE-Devs/CodenameEngine/blob/main/source/funkin/backend/scripting/events/GameOverEvent.hx))
+
+onPostGameOver([GameOverEvent](https://github.com/FNF-CNE-Devs/CodenameEngine/blob/main/source/funkin/backend/scripting/events/GameOverEvent.hx))
+
+onSongEnd()
+
+onPlayerMiss([NoteMissEvent](https://github.com/FNF-CNE-Devs/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteMissEvent.hx))
+
+onPlayerHit([NoteHitEvent](https://github.com/FNF-CNE-Devs/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteHitEvent.hx))
+
+onDadHit([NoteHitEvent](https://github.com/FNF-CNE-Devs/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteHitEvent.hx))
+
+onNoteHit([NoteHitEvent](https://github.com/FNF-CNE-Devs/CodenameEngine/blob/main/source/funkin/backend/scripting/events/NoteHitEvent.hx))
+
+stepHit(curStep:Int)
+
+beatHit(curBeat:Int)
+
+measureHit(curMeasure:Int)
