@@ -1,3 +1,15 @@
+```diff
+- !---------------------------------------------------------------------------------------!
+- !                                                                                       !
+- !   This wiki is old, we have made our own website at https://fnf-cne-devs.github.io/   !
+- !                                                                                       !
+- !---------------------------------------------------------------------------------------!
+```
+
+Link here: https://fnf-cne-devs.github.io/
+
+-------
+
 ⚠️ trying to work on this outdated shit, if you are confused about anything lmk (`@wizardmantis441`) on both twitter or discord and i'll try to explain it here
 
 ⚠️ NOTE: I've noticed a SHIT ton of people in the psych server just looking at this engine for 10 seconds and going "yeah this is shit", if you are one of these people and actually want to learn, DM `@wizardmantis441` (that's me :D), i've been following this project since its beginning and would love to fill you in. if you see any issues with it PLEASE create a github issue, that's what they are for 🙏 
